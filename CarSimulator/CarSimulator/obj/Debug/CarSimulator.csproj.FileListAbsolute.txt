@@ -1,0 +1,10 @@
+C:\Users\user1\source\repos\CarSimulator\CarSimulator\bin\Debug\CarSimulator.exe.config
+C:\Users\user1\source\repos\CarSimulator\CarSimulator\bin\Debug\CarSimulator.exe
+C:\Users\user1\source\repos\CarSimulator\CarSimulator\bin\Debug\CarSimulator.pdb
+C:\Users\user1\source\repos\CarSimulator\CarSimulator\obj\Debug\CarSimulator.csproj.AssemblyReference.cache
+C:\Users\user1\source\repos\CarSimulator\CarSimulator\obj\Debug\CarSimulator.Form1.resources
+C:\Users\user1\source\repos\CarSimulator\CarSimulator\obj\Debug\CarSimulator.Properties.Resources.resources
+C:\Users\user1\source\repos\CarSimulator\CarSimulator\obj\Debug\CarSimulator.csproj.GenerateResource.cache
+C:\Users\user1\source\repos\CarSimulator\CarSimulator\obj\Debug\CarSimulator.csproj.CoreCompileInputs.cache
+C:\Users\user1\source\repos\CarSimulator\CarSimulator\obj\Debug\CarSimulator.exe
+C:\Users\user1\source\repos\CarSimulator\CarSimulator\obj\Debug\CarSimulator.pdb
